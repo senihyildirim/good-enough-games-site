@@ -1,5 +1,5 @@
 facebook.com, 2025043341721342, RESELLER, c3e20eee3f780d68
-facebook.com, 6851095460, RESELLER, c3e20eee3f780d68
+facebook.com, 1607822504876255, RESELLER, c3e20eee3f780d68
 
 # ---- iKame (publisher) app-ads.txt list, added 2026-11-25 ----
 #Admob
